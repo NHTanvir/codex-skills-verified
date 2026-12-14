@@ -1,0 +1,59 @@
+[[category]]
+id = "documents"
+title = "Documents and Files"
+intro = "Create, read and edit PDFs, office files and notebooks."
+
+[[category]]
+id = "development"
+title = "Software Development"
+intro = "Build, review and fix code, CLIs and applications."
+
+[[category]]
+id = "git-and-ci"
+title = "Git and CI"
+intro = "Pull requests, review comments and failing checks."
+
+[[category]]
+id = "deployment"
+title = "Deployment"
+intro = "Ship an application to a hosting platform."
+
+[[category]]
+id = "testing-and-browser"
+title = "Testing and Browser"
+intro = "Drive a real browser, capture screens and debug interfaces."
+
+[[category]]
+id = "security"
+title = "Security"
+intro = "Review code for security problems and model threats."
+
+[[category]]
+id = "design"
+title = "Design"
+intro = "Turn designs into code and create visual work."
+
+[[category]]
+id = "ai-and-apis"
+title = "AI and APIs"
+intro = "Build with model APIs, MCP and agent tooling."
+
+[[category]]
+id = "productivity"
+title = "Productivity and Knowledge"
+intro = "Project trackers, notes and meetings."
+
+[[category]]
+id = "audio"
+title = "Audio"
+intro = "Speech generation and transcription."
+
+[[category]]
+id = "writing"
+title = "Writing and Communication"
+intro = "Co-author documents, write internal updates and keep a brand voice."
+
+[[category]]
+id = "workflow"
+title = "Agent Workflow"
+intro = "Process skills that change how an agent plans, tests and reviews its work."
