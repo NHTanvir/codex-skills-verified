@@ -1,0 +1,438 @@
+{
+  "checked": "2026-12-14",
+  "skills": {
+    "anthropics/skills:skills/algorithmic-art/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2025-12-01",
+      "verified": true,
+      "state": "stale",
+      "note": "last commit 2025-12-01"
+    },
+    "anthropics/skills:skills/brand-guidelines/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2025-12-01",
+      "verified": true,
+      "state": "stale",
+      "note": "last commit 2025-12-01"
+    },
+    "anthropics/skills:skills/canvas-design/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2025-12-01",
+      "verified": true,
+      "state": "stale",
+      "note": "last commit 2025-12-01"
+    },
+    "anthropics/skills:skills/doc-coauthoring/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2025-12-04",
+      "verified": true,
+      "state": "stale",
+      "note": "last commit 2025-12-04"
+    },
+    "anthropics/skills:skills/docx/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2026-11-16",
+      "verified": true,
+      "state": "ok"
+    },
+    "anthropics/skills:skills/frontend-design/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2026-09-03",
+      "verified": true,
+      "state": "ok"
+    },
+    "anthropics/skills:skills/internal-comms/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2025-12-01",
+      "verified": true,
+      "state": "stale",
+      "note": "last commit 2025-12-01"
+    },
+    "anthropics/skills:skills/mcp-builder/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2026-10-28",
+      "verified": true,
+      "state": "ok"
+    },
+    "anthropics/skills:skills/pdf/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2026-11-06",
+      "verified": true,
+      "state": "ok"
+    },
+    "anthropics/skills:skills/pptx/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2026-11-16",
+      "verified": true,
+      "state": "ok"
+    },
+    "anthropics/skills:skills/skill-creator/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-03-06",
+      "verified": true,
+      "state": "ok"
+    },
+    "anthropics/skills:skills/slack-gif-creator/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2025-12-01",
+      "verified": true,
+      "state": "stale",
+      "note": "last commit 2025-12-01"
+    },
+    "anthropics/skills:skills/theme-factory/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2025-12-01",
+      "verified": true,
+      "state": "stale",
+      "note": "last commit 2025-12-01"
+    },
+    "anthropics/skills:skills/web-artifacts-builder/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2025-12-01",
+      "verified": true,
+      "state": "stale",
+      "note": "last commit 2025-12-01"
+    },
+    "anthropics/skills:skills/webapp-testing/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2025-12-01",
+      "verified": true,
+      "state": "stale",
+      "note": "last commit 2025-12-01"
+    },
+    "anthropics/skills:skills/xlsx/SKILL.md": {
+      "license": "custom",
+      "flags": [],
+      "last_commit": "2026-11-14",
+      "verified": true,
+      "state": "ok"
+    },
+    "obra/superpowers:skills/brainstorming/SKILL.md": {
+      "license": "MIT",
+      "flags": [],
+      "last_commit": "2026-12-12",
+      "verified": true,
+      "state": "ok"
+    },
+    "obra/superpowers:skills/requesting-code-review/SKILL.md": {
+      "license": "MIT",
+      "flags": [],
+      "last_commit": "2026-12-12",
+      "verified": true,
+      "state": "ok"
+    },
+    "obra/superpowers:skills/systematic-debugging/SKILL.md": {
+      "license": "MIT",
+      "flags": [],
+      "last_commit": "2026-12-12",
+      "verified": true,
+      "state": "ok"
+    },
+    "obra/superpowers:skills/test-driven-development/SKILL.md": {
+      "license": "MIT",
+      "flags": [],
+      "last_commit": "2026-09-19",
+      "verified": true,
+      "state": "ok"
+    },
+    "obra/superpowers:skills/using-git-worktrees/SKILL.md": {
+      "license": "MIT",
+      "flags": [],
+      "last_commit": "2026-12-12",
+      "verified": true,
+      "state": "ok"
+    },
+    "obra/superpowers:skills/verification-before-completion/SKILL.md": {
+      "license": "MIT",
+      "flags": [],
+      "last_commit": "2026-07-24",
+      "verified": true,
+      "state": "ok"
+    },
+    "obra/superpowers:skills/writing-plans/SKILL.md": {
+      "license": "MIT",
+      "flags": [],
+      "last_commit": "2026-12-12",
+      "verified": true,
+      "state": "ok"
+    },
+    "obra/superpowers:skills/writing-skills/SKILL.md": {
+      "license": "MIT",
+      "flags": [],
+      "last_commit": "2026-12-12",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/aspnet-core/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-03-04",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/chatgpt-apps/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-03-02",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/cli-creator/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-04-10",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/cloudflare-deploy/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-02-02",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/figma-implement-design/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-03-24",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/gh-address-comments/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2025-12-19",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/gh-fix-ci/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-01-30",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/jupyter-notebook/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-01-31",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/linear/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-01-31",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/migrate-to-codex/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-05-01",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/netlify-deploy/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-02-02",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/notion-knowledge-capture/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2025-12-19",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/notion-meeting-intelligence/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2025-12-19",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/openai-docs/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-06-17",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/pdf/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-01-30",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/playwright-interactive/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-03-11",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/playwright/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-02-06",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/render-deploy/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-02-02",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/screenshot/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-01-30",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/security-best-practices/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-02-02",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/security-ownership-map/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-02-02",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/security-threat-model/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-02-02",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/sentry/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-04-08",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/speech/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-01-30",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/transcribe/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-01-31",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/vercel-deploy/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-02-21",
+      "verified": true,
+      "state": "ok"
+    },
+    "openai/skills:skills/.curated/yeet/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-05-18",
+      "verified": true,
+      "state": "ok"
+    },
+    "vercel-labs/agent-skills:skills/web-design-guidelines/SKILL.md": {
+      "license": null,
+      "flags": [
+        "unknown-license"
+      ],
+      "last_commit": "2026-11-09",
+      "verified": true,
+      "state": "ok"
+    }
+  }
+}
