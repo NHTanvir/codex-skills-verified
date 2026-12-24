@@ -8,7 +8,7 @@ Skills that use Claude-only frontmatter keys are tagged `claude-flavoured`, so C
 
 Install a skill with the line shown on its entry. The skills installer places it in `~/.agents/skills/<name>`, which Codex reads for your user, or in `.agents/skills/<name>` for one project.
 
-**52 skills.** Every entry last verified on 2026-12-14.
+**57 skills.** Every entry last verified on 2026-12-14.
 
 ## Contents
 
@@ -97,9 +97,11 @@ Turn designs into code and create visual work.
 
 Build with model APIs, MCP and agent tooling.
 
+- [lab-result-interpreter (healthvietnam/healthvietnam.com)](https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills/lab-result-interpreter) - Interprets blood panels, SI/US units, and 60 clinical calculators via zero-auth Health Vietnam Remote MCP. Tags: verified, unknown-license, needs-mcp, updated 2026-12-21. Install with `npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter -a codex -g`.
 - [mcp-builder (anthropics/skills)](https://github.com/anthropics/skills/tree/HEAD/skills/mcp-builder) - Guides creating high-quality MCP servers in Python or TypeScript. Tags: verified, custom, needs-node, needs-python, updated 2026-10-28. Install with `npx skills add anthropics/skills --skill mcp-builder -a codex -g`.
 - [migrate-to-codex (openai/skills)](https://github.com/openai/skills/tree/HEAD/skills/.curated/migrate-to-codex) - Moves instruction files, skills, agents and MCP config into Codex files. Tags: verified, unknown-license, updated 2026-05-01. Install with `npx skills add openai/skills --skill migrate-to-codex -a codex -g`.
 - [openai-docs (openai/skills)](https://github.com/openai/skills/tree/HEAD/skills/.curated/openai-docs) - Answers questions about building with OpenAI products using current official docs. Tags: verified, unknown-license, updated 2026-06-17. Install with `npx skills add openai/skills --skill openai-docs -a codex -g`.
+- [sea-multilingual-health-navigator (healthvietnam/healthvietnam.com)](https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills/sea-multilingual-health-navigator) - Navigates 28 clinical specialties, 60 tools, 52 health quizzes, and methodology hubs across 8 SEA languages. Tags: verified, unknown-license, needs-mcp, updated 2026-12-21. Install with `npx skills add healthvietnam/healthvietnam.com --skill sea-multilingual-health-navigator -a codex -g`.
 - [skill-creator (anthropics/skills)](https://github.com/anthropics/skills/tree/HEAD/skills/skill-creator) - Helps create, test and improve skills. Tags: verified, unknown-license, needs-python, updated 2026-03-06. Install with `npx skills add anthropics/skills --skill skill-creator -a codex -g`.
 - [slack-gif-creator (anthropics/skills)](https://github.com/anthropics/skills/tree/HEAD/skills/slack-gif-creator) - Creates animated GIFs sized and optimised for Slack. Tags: verified, stale, custom, needs-python, updated 2025-12-01. Install with `npx skills add anthropics/skills --skill slack-gif-creator -a codex -g`.
 
@@ -108,8 +110,11 @@ Build with model APIs, MCP and agent tooling.
 Project trackers, notes and meetings.
 
 - [linear (openai/skills)](https://github.com/openai/skills/tree/HEAD/skills/.curated/linear) - Reads, creates and updates issues, projects and workflows in Linear. Tags: verified, unknown-license, needs-mcp, updated 2026-01-31. Install with `npx skills add openai/skills --skill linear -a codex -g`.
+- [maternal-and-family-wellness (healthvietnam/healthvietnam.com)](https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills/maternal-and-family-wellness) - Supports pregnancy, pediatric dosing, Vietnam vaccines, BP tracking, and senior fall screening across 8 languages. Tags: verified, unknown-license, needs-mcp, updated 2026-12-21. Install with `npx skills add healthvietnam/healthvietnam.com --skill maternal-and-family-wellness -a codex -g`.
+- [medical-qa-research (healthvietnam/healthvietnam.com)](https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills/medical-qa-research) - Answers clinical, medication, herb-drug, and Vietnam facility questions across 8 languages via Health Vietnam MCP. Tags: verified, unknown-license, needs-mcp, updated 2026-12-21. Install with `npx skills add healthvietnam/healthvietnam.com --skill medical-qa-research -a codex -g`.
 - [notion-knowledge-capture (openai/skills)](https://github.com/openai/skills/tree/HEAD/skills/.curated/notion-knowledge-capture) - Turns chats and notes into structured Notion pages such as wiki entries and FAQs. Tags: verified, unknown-license, needs-mcp, updated 2025-12-19. Install with `npx skills add openai/skills --skill notion-knowledge-capture -a codex -g`.
 - [notion-meeting-intelligence (openai/skills)](https://github.com/openai/skills/tree/HEAD/skills/.curated/notion-meeting-intelligence) - Prepares agendas and pre-reads from Notion context and research. Tags: verified, unknown-license, needs-mcp, updated 2025-12-19. Install with `npx skills add openai/skills --skill notion-meeting-intelligence -a codex -g`.
+- [nutrition-and-diet-planner (healthvietnam/healthvietnam.com)](https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills/nutrition-and-diet-planner) - Plans WHO Asia-Pacific BMI, TDEE, protein, sodium, and supplement upper-limit targets using clinical MCP tools. Tags: verified, unknown-license, needs-mcp, updated 2026-12-21. Install with `npx skills add healthvietnam/healthvietnam.com --skill nutrition-and-diet-planner -a codex -g`.
 - [sentry (openai/skills)](https://github.com/openai/skills/tree/HEAD/skills/.curated/sentry) - Inspects Sentry issues and recent production errors with read-only queries. Tags: verified, unknown-license, needs-api-key, updated 2026-04-08. Install with `npx skills add openai/skills --skill sentry -a codex -g`.
 
 ## Audio
