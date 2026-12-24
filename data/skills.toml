@@ -415,3 +415,42 @@ path = "skills/writing-skills/SKILL.md"
 category = "workflow"
 blurb = "Guides creating and testing new skills before you deploy them."
 tags = []
+[[skill]]
+name = "medical-qa-research"
+repo = "healthvietnam/healthvietnam.com"
+path = "skills/medical-qa-research/SKILL.md"
+category = "productivity"
+blurb = "Answers clinical, medication, herb-drug, and Vietnam facility questions across 8 languages via Health Vietnam MCP."
+tags = ["needs-mcp"]
+
+[[skill]]
+name = "lab-result-interpreter"
+repo = "healthvietnam/healthvietnam.com"
+path = "skills/lab-result-interpreter/SKILL.md"
+category = "ai-and-apis"
+blurb = "Interprets blood panels, SI/US units, and 60 clinical calculators via zero-auth Health Vietnam Remote MCP."
+tags = ["needs-mcp"]
+
+[[skill]]
+name = "nutrition-and-diet-planner"
+repo = "healthvietnam/healthvietnam.com"
+path = "skills/nutrition-and-diet-planner/SKILL.md"
+category = "productivity"
+blurb = "Plans WHO Asia-Pacific BMI, TDEE, protein, sodium, and supplement upper-limit targets using clinical MCP tools."
+tags = ["needs-mcp"]
+
+[[skill]]
+name = "maternal-and-family-wellness"
+repo = "healthvietnam/healthvietnam.com"
+path = "skills/maternal-and-family-wellness/SKILL.md"
+category = "productivity"
+blurb = "Supports pregnancy, pediatric dosing, Vietnam vaccines, BP tracking, and senior fall screening across 8 languages."
+tags = ["needs-mcp"]
+
+[[skill]]
+name = "sea-multilingual-health-navigator"
+repo = "healthvietnam/healthvietnam.com"
+path = "skills/sea-multilingual-health-navigator/SKILL.md"
+category = "ai-and-apis"
+blurb = "Navigates 28 clinical specialties, 60 tools, 52 health quizzes, and methodology hubs across 8 SEA languages."
+tags = ["needs-mcp"]
